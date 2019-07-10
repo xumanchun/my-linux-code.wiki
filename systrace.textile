@@ -22,15 +22,15 @@ python systrace.py frep workp idle input mmc app irp camera audio -o mytrace.htm
 
 python systrace.py参数简单说明:
 参数名	意义
--h,--help	帮助信息
+-h ， --help	帮助信息
 -o <FILE>	保存的文件名
--t N,--time=N	多少秒内的数据，默认为5秒，以当前时间点往后倒N个时间
--b N,--buf-size=N	单位为千字节,限制数据大小
+-t N，--time=N	多少秒内的数据，默认为5秒，以当前时间点往后倒N个时间
+-b N，--buf-size=N	单位为千字节,限制数据大小
 -k <KFUNCS> --ktrace=<KFUNCS>	追踪特殊的方法
--l,--list-categories	设置追踪的标签
--a <APP_NAME>,--app=<APP_NAME>	包名
+-l，--list-categories	设置追踪的标签
+-a <APP_NAME>，--app=<APP_NAME>	包名
 --from-file=<FROM_FILE>	创建报告的来源trace文件
--e <DEVICE_SERIAL>,--serial=<DEVICE_SERIAL>	设备号
+-e <DEVICE_SERIAL>，--serial=<DEVICE_SERIAL>	设备号
 
 其中常见系统模块标签可选项如下:
 标签名	意义
