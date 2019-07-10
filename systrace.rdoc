@@ -35,36 +35,36 @@ python systrace.py参数简单说明:
 
 其中常见系统模块标签可选项如下:
 标签名	意义
-gfx			Graphics
-input		Input
-view			View
-webview		Webview
-vm			Window Manager
-am			Activity Manager
-sm			Sync Manager
-audio		Audio
-video		Video
-camera		Camera
-hal			Hardware Modules
-app			Applicatin
-res			Resource Loading
-dalvik		Dalvik VM
-rs			RenderScript
-bionic		Bionic C Library
-power		Power Management
-sched		Cpu Scheduling
-irq IRQ		Events
-freq			Cpu Frequency
-membus		Memory Bus Utilization
-idle			Cpu Idle
-disk			Disk input and output
-mmc		eMMC commands
-load			Cpu Load
-sync			Synchronization Manager
-workq		Kernel Workqueues
-memreliaim	Kernel Memory Reclaim
-regulators	Voltage and Current Regulators
-binder_driver	Binder IPC
+* gfx			Graphics
+* input		Input
+* view			View
+* webview		Webview
+* vm			Window Manager
+* am			Activity Manager
+* sm			Sync Manager
+* audio		Audio
+* video		Video
+* camera		Camera
+* hal			Hardware Modules
+* app			Applicatin
+* res			Resource Loading
+* dalvik		Dalvik VM
+* rs			RenderScript
+* bionic		Bionic C Library
+* power		Power Management
+* sched		Cpu Scheduling
+* irq IRQ		Events
+* freq			Cpu Frequency
+* membus		Memory Bus Utilization
+* idle			Cpu Idle
+* disk			Disk input and output
+* mmc		eMMC commands
+* load			Cpu Load
+* sync			Synchronization Manager
+* workq		Kernel Workqueues
+* memreliaim	Kernel Memory Reclaim
+* regulators	Voltage and Current Regulators
+* binder_driver	Binder IPC
 
 (也可以用eclipse或Android Studio中的DDMS抓取systrace）
 
